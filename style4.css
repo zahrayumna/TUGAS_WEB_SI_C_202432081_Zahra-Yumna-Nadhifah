@@ -1,0 +1,13 @@
+/* ZahraYumnaNadhifah_202432081 */
+
+body {
+    background: linear-gradient(135deg, red 0%, #2c3e50 100%);
+}
+
+.card {
+    border-radius: 15px;
+}
+
+.nav-link:hover {
+    color: #f1c40f !important;
+}
